@@ -1,6 +1,12 @@
 This is a game built for Snow Globe
 
 
+Made using Godot and free sprite assets form itch.io
+
+
+I hope to add a few more levels to this particular game!
+
+
 INSTRUCTIONS ON HOW TO PLAY THE GAME
 
 
