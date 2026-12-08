@@ -2,8 +2,14 @@ This is a game built for Snow Globe
 
 
 INSTRUCTIONS ON HOW TO PLAY THE GAME
+
+
 Use A for Left
+
+
 Use D for Right
+
+
 Use W for Jumping
 
 
